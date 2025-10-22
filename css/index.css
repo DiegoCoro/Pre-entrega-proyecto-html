@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Life+Savers:wght@400;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Life+Savers:wght@400;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Della+Respira&family=Life+Savers:wght@400;700;800&display=swap');
+
+* {
+  margin: 0.1;
+  padding: 0.1;
+  box-sizing: border-box;
+}
+
+.titulo {
+    font-family: "della respira";
+    background-color: #e75e7a;
+    border: 1px solid rgba(6, 7, 6, 0.205);
+    text-align: center;
+    font-size: clamp(30px, 8vw, 15px);
+}
+
+.header {
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+        
+
+}
+
+.imagen {
+    width: 20%;    
+    
+}
+
+.imagen2 {
+    width: 20%;    
+    
+}
+
+.gif {
+    width: 25%;    
+
+}
+
+.menu {
+    background-color: rgb(255, 255, 255);
+    border: 1px solid;
+    
+}
+
+.lista-links {
+    font-family:"Life Savers", sans-serif;
+    list-style-type: none;
+    display: flex;
+    padding: 1px 12px 1px;
+    margin: 1px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    font-size: x-large;
+}
+
+.link {
+    text-decoration: none;
+    color:rgb(57, 196, 57);
+}
+.bienvenida {
+    text-align: center;
+    font-size: x-large;
+    border: 1px solid rgb(55, 244, 18);
+    background-color: aliceblue;
+}
+
+.producto{
+    font-family: "della respira";
+    background-color: #d45252c2;
+    text-align: center;
+    padding: 10px 20px 10px;
+    color: rgb(224, 246, 246);
+   
+}
+.productos {
+    
+    text-align: center;
+    padding: 1px 10px 10px;
+    color: rgb(15, 16, 16);
+
+}
+.prod-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.prod-item{
+    border: 1px solid rgb(0, 255, 26);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.prod-tit {
+    text-align: center;
+    margin-bottom: 8px;
+}
+.precio {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.off {
+    color: blue;
+}
+.descripcion {
+    width: 280px;
+    margin-bottom: 8px;
+}
+
+.texto {
+    font-family: "Comic Neue", sans-serif;
+    font-weight: 700;
+    font-size: clamp(10px, 8vw, 15px);
+    font-style:italic;
+
+}
+
+.botonera {
+    text-align: center;
+}
+
+.btn-agregar {
+    font-family: "della respira";
+    margin: 8px;
+    background-color: rgb(196, 200, 255);
+    color: azure;
+    font-size: 16px;
+    padding: 4px;
+}
+
+.btn-agregar:hover {
+    background-color: #e75e7a;
+}
+
+.imagen-card {
+    width: 280px;
+}
+.contacto {
+    text-align: center;
+    color: rgb(238, 248, 248);
+    background-color: rgb(42, 115, 178);
+    font-family: "della respira";
+    margin: 1px;
+}
+
+.redes {
+    text-align: center;
+    padding: 5px;
+    border: 1px solid goldenrod;
+    margin: 1px;        
+}
+
+.mapa {
+   margin: 10px;
+    
+}
+.footer {
+    text-align: center;
+    font-family: "della respira";
+    background-color: #f6f7f62c;
+    padding: 4px;
+}
